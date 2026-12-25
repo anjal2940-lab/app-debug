@@ -48,3 +48,4 @@ app/src/main/java/com/tapas/redminote12/
 - `minSdk 26`, `targetSdk 34`, Kotlin + Jetpack Compose, Retrofit/OkHttp
   for networking.
 - No tokens, keys, or secrets live in source control — see `.gitignore`.
+
